@@ -8,6 +8,7 @@ body:
         Thank you for submitting a question!
 
         - Please check if your question was already asked in another issue
+        - Check the [CheatBreaker FAQ](https://cheatbreaker.net/faq) for an answer
         - Provide as many details as possible
 
   - type: dropdown

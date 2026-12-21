@@ -1,0 +1,149 @@
+name: 🐞 Launcher issue
+description: Report a problem that happens before the game window opens.
+title: "[Launcher] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Read this before you type
+        You might be trying to rush to get help as soon as possible and just put in little information. That will get this issue closed without a response. In order for us to help you, we need a lot of details.
+
+        - Search our [Self Diagnostics](https://docs.cheatbreaker.net/category/self-diagnostics) to see if your issue is already mentioned.
+        - If your issue is not covered there, check existing GitHub issues. If you find a similar issue, comment there instead of creating a new one.
+        - If you have multiple issues, create a separate issue for each one.
+        - Launcher issues happen before the game window opens. Do not include in-game details.
+        - Use the issue title as a simple one-line summary (20-100 characters).
+        - The logs are already redacted. Upload both required log files without editing or pasting their contents.
+        - Please do not spam, ping staff, divert staff, or ask for ETAs. Staff will respond when able to investigate.
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe your issue in detail
+      description: What happens, how often, when it started, what changed, and what you tried to fix it.
+      placeholder: Mention Self Diagnostics pages you checked.
+    validations:
+      required: true
+      min_length: 200
+      max_length: 4000
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How consistently does the issue happen?
+      options:
+        - Always happens, cannot avoid
+        - Reproducible on demand, but avoidable
+        - Seemingly random
+    validations:
+      required: true
+  - type: dropdown
+    id: multiple-computers
+    attributes:
+      label: Is this happening on multiple computers?
+      options:
+        - Only have one computer with CheatBreaker installed
+        - Have multiple computers, only happens with one
+        - Happens with multiple computers, but not all
+        - Happens on all computers
+    validations:
+      required: true
+  - type: dropdown
+    id: when-started
+    attributes:
+      label: When did this start happening?
+      options:
+        - This is my first time using CheatBreaker
+        - Worked before, started happening recently
+        - Worked before, has been an issue for a long time
+        - Always been an issue to the best of my knowledge
+    validations:
+      required: true
+  - type: textarea
+    id: when-started-details
+    attributes:
+      label: You said this used to work. What changed?
+      description: If it worked before, tell us as much as you can about what was different around when it started. Otherwise, leave this blank.
+      placeholder: For example, what were you doing, installing, or updating around the time it started?
+    validations:
+      required: false
+      min_length: 50
+      max_length: 1000
+  - type: dropdown
+    id: immediacy
+    attributes:
+      label: Does it start immediately, or take time?
+      options:
+        - The issue starts immediately upon opening CheatBreaker
+        - The issue takes time before showing up
+    validations:
+      required: true
+  - type: textarea
+    id: issue-looks-like
+    attributes:
+      label: What does the issue look like?
+    validations:
+      required: true
+      min_length: 100
+      max_length: 800
+  - type: textarea
+    id: prior-activity
+    attributes:
+      label: What did you do before it started?
+      description: If the issue takes time before showing up, describe what you were doing beforehand. Otherwise, leave this blank.
+    validations:
+      required: false
+      min_length: 50
+      max_length: 500
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Detailed steps to reproduce
+      description: Be specific. If you do not know exact steps, describe what you were doing before the issue happened.
+    validations:
+      required: true
+      min_length: 50
+      max_length: 400
+  - type: textarea
+    id: recent-changes
+    attributes:
+      label: Any changes/updates recently?
+      description: Mention any updates or changes, even if they do not feel related. If nothing changed, write "none".
+    validations:
+      required: true
+      min_length: 10
+      max_length: 200
+  - type: textarea
+    id: steps-tried
+    attributes:
+      label: What steps have you tried to fix it?
+      description: Check the [Self Diagnostics](https://docs.cheatbreaker.net/self-diagnostics/overview) for possible solutions. Include a link to the specific page you checked.
+      placeholder: Include the Self Diagnostics link you followed.
+    validations:
+      required: true
+      min_length: 50
+      max_length: 400
+  - type: upload
+    id: video
+    attributes:
+      label: Upload a video showing the issue
+      description: Required unless you provide a video link below.
+    validations:
+      required: false
+      accept: ".mp4,.mov,.webm"
+  - type: input
+    id: video-link
+    attributes:
+      label: Or paste a video link instead
+      description: Required unless you uploaded a video above.
+      placeholder: "https://..."
+    validations:
+      required: false
+  - type: upload
+    id: launcher-logs
+    attributes:
+      label: Launcher logs
+      description: Upload both non-empty files named exactly renderer.log and rendererOld.log.
+    validations:
+      required: true
+      accept: ".log"

@@ -1,0 +1,36 @@
+name: 💡 Suggestion
+description: Submit client or launcher suggestions and feature requests.
+title: "[Suggestion] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting a feature!
+
+        - Please run the game and try existing features before suggesting a new one.
+        - Check the current [Client feature list](https://docs.cheatbreaker.net/category/client), [Connect with CheatBreaker](https://docs.cheatbreaker.net/category/connect-with-cheatbreaker), and [Bukkit API](https://docs.cheatbreaker.net/category/bukkit-api) docs to see if the feature already exists.
+        - Check if your suggestion was already suggested or already exists in-game.
+        - Keep the suggestion simple, but explain why it would be beneficial.
+        - For broken behavior, use the Launcher or In-game issue form instead.
+        - To upvote a suggestion, react with ❤️.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would you like to suggest?
+      description: Please keep this as simple as possible.
+      placeholder: Please keep this as simple as possible.
+    validations:
+      required: true
+      min_length: 20
+      max_length: 100
+  - type: textarea
+    id: suggestion-justification
+    attributes:
+      label: Why should we implement this suggestion?
+      description: Please be as descriptive as possible, and include why you feel it would be beneficial.
+      placeholder: Please be as descriptive as possible, and include why you feel it would be beneficial.
+    validations:
+      required: true
+      min_length: 30
