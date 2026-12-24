@@ -94,7 +94,7 @@ body:
     id: tested-clients
     attributes:
       label: Tested clients, issue didn't happen
-      description: You must test Vanilla Minecraft or OptiFine without a mod loader before reporting.
+      description: Check a client only if the issue did not happen on it.
       options:
         - label: Other clients were not tested
           required: false
